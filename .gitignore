@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.claude/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# web/ (tsc -b 프로젝트 참조가 vite.config.ts를 소스 트리에 컴파일해 남기는 산출물 포함)
+web/node_modules/
+web/dist/
+web/vite.config.js
+web/vite.config.d.ts
+web/*.tsbuildinfo
+
+# 배포 시크릿 (docs/DEPLOYMENT.md 참고, .env.example을 복사해서 채울 것)
+.env
+
+# docker-compose가 만드는 로컬 postgres 데이터
+/data/

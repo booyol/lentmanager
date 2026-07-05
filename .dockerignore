@@ -1,0 +1,10 @@
+.git
+**/build/
+**/.gradle/
+**/node_modules/
+app/
+*.apk
+*.aab
+.env
+local.properties
+ref/
